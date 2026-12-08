@@ -11,8 +11,6 @@ Click the board to give it the keys, and press Esc to hand them back to the prom
 
 ## Install
 
-This repo is private, so you need to be a collaborator and have git access to GitHub (`gh auth login` is enough).
-
 ```
 /plugin marketplace add StefanJonssonInExchange/claude-games
 /plugin install snake@local-mods
