@@ -1,6 +1,7 @@
 {
   "name": "jungle-marbles",
   "version": "0.1.0",
+  "author": { "name": "Stefan Jonsson" },
   "description": "Jungle marble blast in a band above the prompt; /marbles opens it",
   "types": "./types/index.d.ts"
 }
