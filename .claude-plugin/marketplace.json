@@ -1,0 +1,8 @@
+{
+  "name": "local-mods",
+  "owner": { "name": "Stefan Jonsson" },
+  "plugins": [
+    { "name": "snake", "source": "./snake" },
+    { "name": "jungle-marbles", "source": "./jungle-marbles" }
+  ]
+}
